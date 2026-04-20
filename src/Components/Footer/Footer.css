@@ -1,0 +1,21 @@
+.footer {
+  display: grid;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #fff;
+  grid-template-columns: 50% 50%;
+  background: #e6e4e4;
+  color: black;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: black;
+  margin-top: 5px;
+}

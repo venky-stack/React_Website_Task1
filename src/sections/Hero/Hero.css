@@ -1,0 +1,44 @@
+.hero {
+  display: grid;
+  align-items: center;
+  padding: 60px;
+  grid-template-columns: 50% 50%;
+  background: #fff;
+  gap: 20px;
+}
+
+.hero-text {
+  flex: 1;
+  justify-content: first baseline;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.hero-text button {
+  padding: 10px 20px;
+  background: #ff7f87;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.hero-text-companies-img {
+  width: 50px;
+  height: 50px;
+  gap: 20px;
+  display: flex;
+  border-radius: 10px;
+}
+.hero-img img {
+  width: 550px;
+  border-radius: 10px;
+  height: 500px;
+}

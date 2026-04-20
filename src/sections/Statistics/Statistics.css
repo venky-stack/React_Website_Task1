@@ -1,0 +1,13 @@
+.stats {
+  background: #ff8f8f;
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+.stats-box {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 20px;
+}
